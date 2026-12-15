@@ -47,3 +47,18 @@
 	• 主机记录：nav（根据你的子域名前缀填写）
 	• 记录值：你的项目名.pages.dev
 5. 回到 Cloudflare 页面点击 检查 DNS 记录，等待几分钟 SSL 证书状态变为 有效（Active），即可直接通过你的自定义域名访问导航站。
+
+
+注意：
+
+确认你创建的是真正的 Pages 项目（而非 Worker）
+
+Cloudflare 控制台近期把创建入口合并了，如果不注意看，默认点“创建应用程序”会直接建立 Worker（从而自动执行 npx wrangler deploy 并报错）。请按以下路径检查：
+1. 回到 Cloudflare 控制台的 计算（Workers 和 Pages） 总览页，点击右上角的 创建（Create）。
+2. 关键点：不要直接点“创建应用程序”或导入仓库！请把页面滚动到最下方，找到一行较小的文字链接：“寻找 Pages？立即开始使用（Looking for Pages? Get started）”，点击它进入真正的 Pages 创建流程。
+3. 选择 连接到 Git -> 选中你的仓库。
+4. 在设置构建和部署页面：
+	• 框架预设：无（None）
+	• 构建命令：保持完全空白（千万不要填 npx wrangler deploy）
+	• 构建输出目录：保持完全空白（或填 /）
+5. 点击 保存并部署。
