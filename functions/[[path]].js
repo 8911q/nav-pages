@@ -183,7 +183,7 @@ async function renderHomePage(env) {
         <head>
             <meta charset="UTF-8">
             <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>HvsKer 的导航站点 | ${currentTheme.name}</title>
+            <title>域名集合站点 | ${currentTheme.name}</title>
             <style>
                 :root {
                     ${currentTheme.css}
@@ -375,7 +375,7 @@ async function renderHomePage(env) {
             <div class="container">
                 <div class="header-container">
                     <header>
-                        <h1>HvsKer 的导航站点</h1>
+                        <h1>域名集合站点</h1>
                     </header>
                     
                     <div class="top-right-controls" id="top-right-controls">
@@ -403,7 +403,7 @@ async function renderHomePage(env) {
                 </main>
 
                 <footer>
-                    <p>版权所有 © 2025 - * HvsKer</p>
+                    <p>版权所有 © 2025 - 2027 林旭</p>
                 </footer>
             </div>
             
